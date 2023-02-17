@@ -7,3 +7,10 @@ https://user-images.githubusercontent.com/16425420/219595822-6e4b9335-3c79-4cf4-
 #### 新建绘制棋盘view 继承SurfaceViewDraw与SurfaceViewTouch
 `public class ClearanceView implements SurfaceViewDraw, SurfaceViewTouch`
 #### 实现draw方法与onTouchEvent方法
+`public void draw(Canvas canvas) {
+…………
+}`
+`public boolean onTouchEvent(MotionEvent event) {
+…………
+}`
+CustomSurfaceView中添加ClearanceView后，会根据添加进的子view一一进行绘制，以实现游戏动态刷新的效果
